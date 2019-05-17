@@ -1,4 +1,3 @@
-# Manifesto for a progressive identity
 
 ## Identity is not who you are, it is what you share
 
