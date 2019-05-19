@@ -3,17 +3,46 @@
 
 Identity in our relationship to others is not how we are, it is what we share. When we share nothing with others about ourselves, we are anonymous. When we share more data about ourselves, we create an identity relationship defined by its data. Is is what we call a claimed identity. Then others people can confirm this identity of yours, then you get socially validated, until someone that is considered an authority validate this identity, now you are a verified identity.
 
-In our physical life, we are sometime limited in our identity decisions by how we look, or what we seem to be. We are often categorized in groups that people believe we belong because we seems to belong in these groups, where may be in our intrinsic identity we are not. We have multiple identities, we are more complex than stereotypes the society brings to us, too often,
+In our physical life, we are sometime limited in our identity decisions by how we look, or what we seem to be. We are often categorized in groups that people believe we belong because we seems to belong in these groups, where may be in our intrinsic identity we are not. We have multiple identities, we are more complex than stereotypes the society brings to us, too often.
+
+## So what is identity?
+
+We could define simply Identity as Identity is a set of attributes that makes an entity definable and recognizable by another entity. This entity can be a human or a machine as a “thing”
+
+Identity is under lots of philosophical debates on sociologic, psychologic, cultural, legal and digital, mostly about the behaviour to the self and to the others.
+Are we the same person always and with everybody?  Intrinsically one would argue to say yes, but in fact this is no.
+
+To answer this question, let’s define our identity as a set of attributes we expose to be identified for the relation we are building with another entity.
+We will see that the identity is defined by the relationship we have with another entity, and this relationship is qualified by the data we share with each other.
+
+When you go buy shoes a shoe maker shop, the relation customer/seller doesn’t need both of you to know all identity of each other.
+The seller just need to know that you are 11 size, that you like/need modern casual style and brown color. It is enough data shared to define your identity for this relationship shoes buyer/Shoes reseller
+For your friends network, you probably need to share your firstname, some stories, share some time (shared experience that produces data).
+For your girlfriend/boyfriend, you will need to share intimate data, secrets that will define this relationship as deep and special.
+For the administration, they need to know your name, SSN, address and other official data that makes you as identifiable a citizen or immigrant.
+If we talk about machines now, for instance with an ATM , you need to share a  credit card and a PIN number to identify you; with your car, you need to have the starting key...
+
+The idea behind that is identity is what an entity( man or machine) shares to establish a relation with an other entity (man or machine). The quality and the granularity of the data shared define the value of the relationship.
+So Identity, it’s all about sharing data and this is what internet builders did not understand for last 15 years.
+
+## What is online identity
+
+Internet identity or internet persona is a digital identity that an Internet user establishes in online communities and websites. It can also be considered as an actively constructed presentation of oneself. Although some people prefer to use their real names online, some Internet users prefer to be anonymous, identifying themselves by means of  an alias or pseudonym, which reveal varying amounts of personally identifiable information. 
+
+If we apply identity to the web, your internet identity is a set of digital attributes that define your relation to an other internet user or website/application. It’s all about sharing data with each of these websites or apps.
+This is why we claim that : in our society, our identity is not who we are, but what we share with the others.
+Ans this is why we need new solutions to share more precisely, with more freedom and more control what we want, to be really ourself.
 
 # Identity is more complex that we think : we have identities 
 
-In our digital life, we can express all our identities the way we want. All our digital avatars are just representations of who we are, so we can be really who we want to be, who we intrinsically believe we are, with different levels. This is why for instance, since Facebook open the gender option via Facebook diversity, people have claimed more that 70+ genders (lot more that classic binary male and female). We have lot more gender identities than gender expressions. Where for gender we can understand easier the concept, we have lots of other aspects of our identities that are limited today by physical limitations and stereotypes, that could be relieved thanks to our digital world, to fully express all our identities and completely align ourselves with our representations and the person we are interacting with.
+In our digital life, we can now express all our identities the way we want, liberated from our physical conditions. All our digital avatars are just *representations of who we are*, so we can be really who we want to be, who we intrinsically believe we are, with different levels and to who we want. This is why for instance, since Facebook open the gender option to a free form via Facebook diversity, people have claimed more that 70+ genders (lot more that classic binary male and female). We have lot more gender identities than gender expressions. Where for gender we can understand easier the concept, we have lots of other aspects of our identities that are limited today by physical limitations and stereotypes, that could be relieved thanks to our digital world, to fully express all our identities and completely align ourselves with our representations and the person we are interacting with.
 You may have faced this issue for instance when in political systems you have to vote for one candidate in an election, and you are for some reforms and against others, but we constrain you to get all or nothing and enclosing you in a binary decision. Sometimes our identities are the same, we try to categorize us in one segment, but actually we belong to many others “in the same time”. Yes I can be an ecologist but thinking that nuclear power should still be on, I can be socialist and still believe that we need reward talent more than the average, I can be a smoker and tell my children that smoking is bad. 
 
 # To fully express your identity, you need your data back
 
-“We believe in the freedom that everyone must be able to express the identity they want in their life, to any person or entity they want. That means that in our digital life, we must be able to share only the data “representation we want to who we want”. This is what we call an ALIAS. And this is why we build ALIAS protocol.
+So the first condition to express our identity is to have full control on our data. And we have enormous quantity of data stored in digital platform. And these digital platforms are capturing these data and not giving it back to users the way users may want. They limit access to the data via API terms of services. This is why for instane Facebook used to allow users to export their friends' list with others applications, where since 2014 they hae stopped to do so. We can claim that our social graph belongs to us, and we should have the right to share it with others, even if we have stored in in a platform like Facebook or Twitter or others.
 
+“We believe in the freedom that everyone must be able to express the identity they want in their life, to any person or entity they want. That means that in our digital life, we must be able to share only the data “representation we want to who we want”. This is what we call an ALIAS. And this is why we build ALIAS protocol.
  
 # We are going from being masses to be a multitude
 
